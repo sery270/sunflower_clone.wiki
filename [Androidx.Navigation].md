@@ -42,7 +42,7 @@ navigation에 fragment 태그가 있고, 각 화면은 해당 태그 내부에 �
 
 그리고, 각 fragment의 kt와 각 화면은 inflate 가 아니라, databinding 됩니다. 
 
-[[Androidx.Databinding]](https://www.notion.so/Androidx-Databinding-5546d39f227d401d896cdf7e39deb8f3)
+[[Androidx.Databinding]](https://github.com/sery270/sunflower_clone/wiki/%5BAndroidx.Databinding%5D)
 
 ## 3. 3개의 fragment의 UI는 별도의 layout과 매핑됩니다. (fg 태그의 layout 속성)
 
