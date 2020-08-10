@@ -16,6 +16,8 @@ Model에서 정의하고 ViewModel에서 처리한 데이터를 의미한다. Vi
 
 *→ data class*
 
+<br/>
+
 # View 🍽🥣
 
 ## UI 및 데이터 렌더링 담당
@@ -34,6 +36,8 @@ Model에서 정의하고 ViewModel에서 처리한 데이터를 의미한다. Vi
 *View는 순수히 UI 적인 부분만 담당하게 된다.*
 
 *ViewModel은 View로부터 호출되어, 유저 인터렉션 및 라이프 사이클과 관련된 처리를 담당하게 된다.* 
+
+<br/>
 
 # ViewModel 👩🏻‍🍳🧑🏾‍🍳
 
@@ -57,7 +61,7 @@ Data Binding 구현 방법
 - Observer 패턴의 Data Binding
 - RxJava2
 
----
+<br/>
 
 ---
 
